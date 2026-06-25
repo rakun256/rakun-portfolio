@@ -32,11 +32,23 @@ export const timeline = [
   {
     title: "Mobile Developer Intern",
     organization: "Doğuş Teknoloji",
-    date: "July 2025 – Present",
+    date: "July 2025 – May 2026",
     description: [
-      "Contribute to the development of Hybee, an office planning application, focusing on enhancing user experience, optimizing performance, and delivering seamless workplace management features.",
-      "Rotate through .NET web backend development using a microservices architecture, gaining hands-on experience with scalable and maintainable enterprise solutions.",
-      "Strengthen full-stack development skills by working on both frontend and backend tasks, actively participating in the design and delivery of user-centered digital services in workplace management and service technology domains.",
+      "Contribute to the development of scalable, user-centered digital solutions across automotive, insurance, and workplace management domains, focusing on mobile experience, performance, and end-to-end usability.",
+      "Develop cross-platform mobile applications using React Native and Flutter, while implementing high-performance, hardware-specific native integrations with Swift for iOS and Kotlin for Android.",
+      "Build maintainable and secure backend services using ASP.NET and microservices architecture, addressing complex data, integration, and security requirements within the insurance sector.",
+      "Strengthen full-stack development expertise by working across mobile frontends and backend services in a hybrid environment, delivering seamless integrations between client applications and enterprise systems.",
+    ],
+  },
+  {
+    title: "Mobile Engineer",
+    organization: "Crs Soft",
+    date: "May 2026 – Present",
+    description: [
+      "Contribute to the mobile development of e-dünya, CRS Soft’s digital transformation brand with a 20% market share in Türkiye’s e-transformation sector, supporting businesses through e-invoice, e-archive, e-ledger, and e-waybill processes.",
+      "Build core mobile architecture and user interfaces using React Native, focusing on delivering reliable, intuitive, and scalable experiences for complex financial workflows.",
+      "Develop native integrations with Kotlin for Android and Swift for iOS to address performance-critical, hardware-specific, and platform-level requirements.",
+      "Translate complex legal regulations and financial processes into seamless, user-friendly mobile features within a highly regulated digital transformation ecosystem.",
     ],
   },
 ];
